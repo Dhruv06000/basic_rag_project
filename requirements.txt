@@ -1,14 +1,5 @@
-# Core
-numpy
-
-# Embeddings
 sentence-transformers
-
-# LLM (Gemini API)
-google-genai
-
-# Environment variables
-python-dotenv
-
-# Optional (recommended)
-scikit-learn
+faiss-cpu
+numpy
+ollama
+pytest

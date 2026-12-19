@@ -1,6 +1,6 @@
-from src.load_data import load_documents
-from src.chunk import chunk_text
-from src.embed import embed_chunks
+from legacy.load_data import load_documents
+from legacy.chunk import chunk_text
+from legacy.embed import embed_chunks
 from config import DOC_PATH, CHUNK_SIZE, OVERLAP
 
 import pickle

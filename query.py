@@ -1,7 +1,7 @@
-from src.embed import embed_query
-from src.retrieve import retrieve
+from legacy.embed import embed_query
+from legacy.retrieve import retrieve
 from config import RETRIEVAL_TOP_K
-from chatbot.llm import generate_response
+from legacy.llm import generate_response
 
 while True:
 
