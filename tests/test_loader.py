@@ -37,7 +37,7 @@ def test_skips_empty_and_whitespace_files(tmp_path):
     (tmp_path / "blank.txt").write_text("   \n  ", encoding="utf-8")
 
     docs = load_documents(tmp_path)
-
+    
     assert [d["metadata"]["source"] for d in docs] == ["good.txt"]
 
 
@@ -46,7 +46,7 @@ def test_skips_file_with_bad_encoding(tmp_path):
     (tmp_path / "bad.txt").write_bytes(b"\xff\xfe\x00bad")
 
     docs = load_documents(tmp_path)
-
+    
     assert [d["metadata"]["source"] for d in docs] == ["good.txt"]
 
 

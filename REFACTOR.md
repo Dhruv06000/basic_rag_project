@@ -265,10 +265,10 @@ User Question -> Query Embedding -> FAISS Search -> Retrieved Chunks
 - [x] Check GPU/CPU utilization (100% GPU, 2.2 GB)
 - [x] Create the project skeleton, `config.py`, `pytest.ini`, `.gitignore`
 
-### Milestone 1: Loader and chunker
-- [ ] Implement `loader.py` with validation
-- [ ] Implement `chunker.py` (correct overlap, metadata, stable IDs, validation)
-- [ ] Tests for both
+### Milestone 1: Loader and chunker (DONE)
+- [x] Implement `loader.py` with validation
+- [x] Implement `chunker.py` (correct overlap, metadata, stable IDs, validation)
+- [x] Tests for both
 
 ### Milestone 2: Embeddings, FAISS and indexing
 - [ ] Implement `embedder.py` (lazy loading, normalization)
