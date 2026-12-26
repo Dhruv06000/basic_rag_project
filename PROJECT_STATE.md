@@ -27,7 +27,7 @@ Last updated: 2026-12-22
 - [ ] Milestone 3: `retriever.py` and `context_builder.py`
 - [ ] Milestone 4: `generator.py` (Ollama, mocked tests)
 - [ ] Milestone 5: `rag_pipeline.py` and `main.py ask`
-- [ ] Milestone 6: full tests, README, cleanup (delete `legacy/`, `index.py`, `query.py`), final push
+- [ ] Milestone 6: full tests, README, cleanup (delete `legacy/`), final push
 
 ## Environment notes
 
@@ -61,6 +61,6 @@ Still to fix:
 
 - `src/generator.py` holds a throwaway Ollama test. It will be rewritten in Milestone 4.
 - `legacy/` holds the old code for reference only and is git-ignored.
-- `index.py` and `query.py` in the repo root are stale. `main.py` replaces them: delete `index.py` after Milestone 2 and `query.py` after Milestone 5.
+- `index.py` and `query.py` were removed; `main.py` (Milestones 2 and 5) replaces them.
 - Decision: plain dicts (not Pydantic) for documents and chunks, so they serialize directly to `chunks.json`.
 - Many documents are under 200 words and become one chunk each, which is expected.
